@@ -1,0 +1,6 @@
+{
+  "name": "Bawk Club",
+  "description": "Hatch your chicken identity, share files with simple tap-to-upload, and cluck with the flock in the coop chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+    color: #2b1e16;
+    background-color: #fdf8e9;
+    user-select: none;
+  }
+}
+
+.font-chewy {
+  font-family: 'Chewy', cursive, sans-serif;
+}
+
+.font-fredoka {
+  font-family: 'Fredoka', 'Nunito', cursive, sans-serif;
+}
+
+.font-nunito {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Authentic Bawk Club Comic Borders & Shadows */
+.comic-border {
+  border: 2.5px solid #2b1e16;
+}
+
+.comic-border-thick {
+  border: 3.5px solid #2b1e16;
+}
+
+.comic-shadow {
+  box-shadow: 3px 3px 0px #2b1e16;
+}
+
+.comic-shadow-sm {
+  box-shadow: 2px 2px 0px #2b1e16;
+}
+
+.comic-shadow-lg {
+  box-shadow: 4px 5px 0px #2b1e16;
+}
+
+.comic-btn {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.comic-btn:hover {
+  transform: translateY(-1px);
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #2b1e16 !important;
+}
+
+@keyframes bawkVibrate {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  20% { transform: translate3d(-2px, 1px, 0) rotate(-1deg); }
+  40% { transform: translate3d(2px, -1px, 0) rotate(1deg); }
+  60% { transform: translate3d(-1.5px, 0.5px, 0) rotate(-0.6deg); }
+  80% { transform: translate3d(1.5px, -0.5px, 0) rotate(0.6deg); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+}
+
+.bawk-btn-vibrate {
+  animation: bawkVibrate 160ms ease-out;
+}
+
+/* Polka dot coop chat pattern */
+.coop-dots-pattern {
+  background-color: #fdf8eb;
+  background-image: radial-gradient(#ebd9bd 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.04);
+}
+::-webkit-scrollbar-thumb {
+  background: #d4c5a9;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5a485;
+}
